@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kolam Bebek - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 min-h-screen">
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-md shadow-md fixed w-full top-0 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <h1 class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-sky-600 bg-clip-text text-transparent">
+                    🦆 Kolam Bebek
+                </h1>
+                <div class="hidden md:flex space-x-7">
+                    <a href="main.html" class="text-gray-800 font-semibold hover:text-blue-600 transition">Home</a>
+                    <a href="profile.html" class="text-gray-600 hover:text-blue-600 transition">Members</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden text-gray-600 hover:text-blue-600">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6">
+        <div class="container mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="space-y-6 text-center lg:text-left">
+                    <div class="inline-block">
+                        <span class="bg-blue-100 text-blue-600 px-4 py-2 rounded-full text-sm font-semibold">
+                            🎮 VTuber Community
+                        </span>
+                    </div>
+                    <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold text-gray-800 leading-tight">
+                        Welcome to
+                        <span class="bg-gradient-to-r from-blue-600 via-sky-600 to-cyan-600 bg-clip-text text-transparent">
+                            Kolam Bebek 
+                        </span>
+                    </h1>
+                    <p class="text-xl text-gray-600 leading-relaxed">
+                        Tempat berkumpulnya para anak-anak bebek yang suka gaming, menyanyi, dan berkreasi! 
+                        Mari bergabung dengan komunitas mereka yang fun dan supportive! ✨
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="profile.html" class="group bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-4 rounded-full font-semibold hover:shadow-2xl hover:scale-105 transition duration-300 flex items-center justify-center">
+                            Meet Our Ducklings
+                            <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                        </a>
+                        <a href="#about" class="bg-white text-gray-700 px-8 py-4 rounded-full font-semibold hover:shadow-xl hover:scale-105 transition duration-300 border-2 border-gray-200 flex items-center justify-center">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Content - Image -->
+                <div class="relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl transform hover:scale-105 transition duration-500">
+                        <img src="assets/kos bebek.png" alt="Kolam Bebek" class="w-full h-auto">
+                        <div class="absolute inset-0 bg-gradient-to-t from-blue-600/20 to-transparent"></div>
+                    </div>
+                    <!-- Floating Elements -->
+                    <div class="absolute -top-6 -right-6 bg-yellow-400 rounded-full p-4 shadow-lg animate-bounce">
+                        <span class="text-4xl">⭐</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="about" class="py-20 px-6 bg-white/50 backdrop-blur-sm">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    Why Join Us? 🌟
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl hover:scale-105 transition duration-300">
+                    <div class="bg-gradient-to-br from-blue-500 to-purple-500 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl">🎮</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Gaming Together</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Main game bareng, streaming seru, dan berbagi momen gaming yang memorable
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl hover:scale-105 transition duration-300">
+                    <div class="bg-gradient-to-br from-pink-500 to-rose-500 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl">🎤</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Creative Content</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Menyanyi, menggambar, dan berkreasi bersama komunitas yang supportif
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl hover:scale-105 transition duration-300">
+                    <div class="bg-gradient-to-br from-purple-500 to-indigo-500 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl">🤝</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Supportive Community</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Bertemu teman baru, saling support, dan tumbuh bersama dengan para anak bebek
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <!-- <section class="py-20 px-6">
+        <div class="container mx-auto">
+            <div class="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 rounded-3xl p-12 text-center shadow-2xl">
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+                    Ready to Join the Pond? 🦆
+                </h2>
+                <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+                    Jangan lewatkan keseruan bersama para ducklings! Support mereka dan jadilah bagian dari keluarga kami.
+                </p>
+                <a href="team.html" class="inline-block bg-white text-purple-600 px-10 py-4 rounded-full font-bold text-lg hover:shadow-2xl hover:scale-105 transition duration-300">
+                    Meet Our Members Now! →
+                </a>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-6 px-6">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-3 gap-8 mb-2">
+                <!-- <div>
+                    <h3 class="text-2xl font-bold mb-4 bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
+                        🦆 Kolam Bebek
+                    </h3>
+                    <p class="text-gray-400">
+                        Komunitas VTuber Indonesia yang penuh keseruan dan kreativitas!
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="main.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="profile.html" class="text-gray-400 hover:text-white transition">Members</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Follow Us</h4>
+                    <p class="text-gray-400 mb-4">Stay connected with our ducklings!</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-gray-800 hover:bg-blue-500 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <span class="text-xl">𝕏</span>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-red-500 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <span class="text-xl">▶</span>
+                        </a>
+                    </div>
+                </div> -->
+            </div>
+            <div class="text-center text-gray-400">
+                <p>&copy; 2024 Kolam Bebek. For our amazing ducklings!</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
